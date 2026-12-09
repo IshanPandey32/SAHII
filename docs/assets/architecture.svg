@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B0F19"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#818CF8"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="620" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="620" rx="16" fill="url(#dotGrid)" opacity="0.7"/>
+  <rect x="1" y="1" width="1198" height="618" rx="15" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="48" fill="#F8FAFC" font-size="22" font-weight="700" letter-spacing="0.5">SAHII System Architecture</text>
+  <text x="40" y="70" fill="#94A3B8" font-size="13">End-to-end messaging, multimodal ingestion, multi-LLM failover, human-in-the-loop safety, and 21-tool execution</text>
+  <line x1="40" y1="86" x2="1160" y2="86" stroke="url(#cyanGrad)" stroke-width="2" opacity="0.6"/>
+
+  <!-- Column 1: Channels -->
+  <g transform="translate(40, 120)">
+    <rect width="210" height="200" rx="12" fill="#111827" stroke="#06B6D4" stroke-width="1.5"/>
+    <rect width="210" height="34" rx="12" fill="#0E7490" opacity="0.35"/>
+    <text x="16" y="22" fill="#22D3EE" font-size="12" font-weight="700" letter-spacing="1">CHANNELS</text>
+
+    <rect x="14" y="48" width="182" height="44" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="26" y="68" fill="#F8FAFC" font-size="13" font-weight="600">Telegram Bot</text>
+    <text x="26" y="84" fill="#94A3B8" font-size="11">Webhook / Long-Polling</text>
+
+    <rect x="14" y="102" width="182" height="44" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="26" y="122" fill="#F8FAFC" font-size="13" font-weight="600">WhatsApp Cloud</text>
+    <text x="26" y="138" fill="#94A3B8" font-size="11">Meta Graph API + HMAC</text>
+
+    <rect x="14" y="156" width="182" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="105" y="175" text-anchor="middle" fill="#38BDF8" font-size="11" font-weight="600">Text • Voice • PDF • DOCX</text>
+  </g>
+
+  <!-- Admin Dashboard Box -->
+  <g transform="translate(40, 355)">
+    <rect width="210" height="120" rx="12" fill="#111827" stroke="#6366F1" stroke-width="1.5"/>
+    <rect width="210" height="34" rx="12" fill="#4338CA" opacity="0.35"/>
+    <text x="16" y="22" fill="#A5B4FC" font-size="12" font-weight="700" letter-spacing="1">OBSERVABILITY</text>
+    <text x="16" y="58" fill="#F8FAFC" font-size="14" font-weight="600">Admin Dashboard (/admin)</text>
+    <text x="16" y="78" fill="#94A3B8" font-size="11">• Token-protected Web UI</text>
+    <text x="16" y="94" fill="#94A3B8" font-size="11">• Service Health &amp; Audit Logs</text>
+    <text x="16" y="110" fill="#94A3B8" font-size="11">• Memory &amp; Tool Inspector</text>
+  </g>
+
+  <!-- Scheduler Box -->
+  <g transform="translate(40, 495)">
+    <rect width="210" height="88" rx="12" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+    <text x="16" y="26" fill="#34D399" font-size="12" font-weight="700" letter-spacing="1">PROACTIVE WORKER</text>
+    <text x="16" y="48" fill="#F8FAFC" font-size="13" font-weight="600">Daily Morning Briefing</text>
+    <text x="16" y="66" fill="#94A3B8" font-size="11">Scheduled 08:30 IST + /briefing</text>
+  </g>
+
+  <!-- Column 2: FastAPI Gateway & Ingestion -->
+  <g transform="translate(295, 120)">
+    <rect width="235" height="200" rx="12" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
+    <rect width="235" height="34" rx="12" fill="#0369A1" opacity="0.35"/>
+    <text x="16" y="22" fill="#7DD3FC" font-size="12" font-weight="700" letter-spacing="1">FASTAPI GATEWAY</text>
+
+    <rect x="14" y="48" width="207" height="62" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="26" y="68" fill="#F8FAFC" font-size="13" font-weight="600">Security &amp; Guardrails</text>
+    <text x="26" y="85" fill="#94A3B8" font-size="11">Allowlist • Secret Token / HMAC</text>
+    <text x="26" y="100" fill="#94A3B8" font-size="11">Per-IP Rate Limit • Dedup Cache</text>
+
+    <rect x="14" y="122" width="207" height="64" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="26" y="142" fill="#F8FAFC" font-size="13" font-weight="600">Multimodal Ingestion</text>
+    <text x="26" y="159" fill="#38BDF8" font-size="11">Groq Whisper (whisper-large-v3-turbo)</text>
+    <text x="26" y="175" fill="#94A3B8" font-size="11">PDF / DOCX / TXT / CSV Extractor</text>
+  </g>
+
+  <!-- Column 2 Bottom: SQLite Persistence -->
+  <g transform="translate(295, 355)">
+    <rect width="235" height="228" rx="12" fill="#111827" stroke="#818CF8" stroke-width="1.5"/>
+    <rect width="235" height="34" rx="12" fill="#4338CA" opacity="0.35"/>
+    <text x="16" y="22" fill="#C7D2FE" font-size="12" font-weight="700" letter-spacing="1">SQLITE &amp; ENCRYPTED STORE</text>
+
+    <rect x="14" y="48" width="207" height="50" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="26" y="68" fill="#F8FAFC" font-size="13" font-weight="600">Persistent Memory</text>
+    <text x="26" y="85" fill="#34D399" font-size="11">Regex secret-filtered facts</text>
+
+    <rect x="14" y="108" width="207" height="50" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="26" y="128" fill="#F8FAFC" font-size="13" font-weight="600">History &amp; Audit Logs</text>
+    <text x="26" y="145" fill="#94A3B8" font-size="11">Conversations + tool audit trail</text>
+
+    <rect x="14" y="168" width="207" height="46" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="26" y="187" fill="#F8FAFC" font-size="13" font-weight="600">Fernet Token Vault</text>
+    <text x="26" y="203" fill="#FBBF24" font-size="11">AES-128-CBC + HMAC OAuth2</text>
+  </g>
+
+  <!-- Column 3: Agent Orchestrator & LLM Router -->
+  <g transform="translate(575, 120)">
+    <rect width="270" height="275" rx="12" fill="#111827" stroke="url(#cyanGrad)" stroke-width="2"/>
+    <rect width="270" height="36" rx="12" fill="#1E1B4B" opacity="0.8"/>
+    <text x="16" y="23" fill="#38BDF8" font-size="12" font-weight="700" letter-spacing="1">AGENT ORCHESTRATOR</text>
+
+    <rect x="14" y="48" width="242" height="56" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="26" y="68" fill="#F8FAFC" font-size="13" font-weight="700">Multi-Step Tool-Calling Loop</text>
+    <text x="26" y="86" fill="#94A3B8" font-size="11">Context injection + schema validation</text>
+
+    <rect x="14" y="116" width="242" height="145" rx="8" fill="#0F172A" stroke="#4F46E5" stroke-width="1.2"/>
+    <text x="26" y="138" fill="#A5B4FC" font-size="12" font-weight="700">MULTI-LLM FAILOVER ROUTER</text>
+
+    <rect x="26" y="148" width="218" height="24" rx="5" fill="#1E293B"/>
+    <text x="36" y="164" fill="#38BDF8" font-size="11" font-weight="600">1. Gemini</text>
+    <text x="108" y="164" fill="#CBD5E1" font-size="11">gemini-2.5-flash (Primary)</text>
+
+    <rect x="26" y="177" width="218" height="24" rx="5" fill="#1E293B"/>
+    <text x="36" y="193" fill="#34D399" font-size="11" font-weight="600">2. Groq</text>
+    <text x="108" y="193" fill="#CBD5E1" font-size="11">openai/gpt-oss-120b</text>
+
+    <rect x="26" y="206" width="218" height="24" rx="5" fill="#1E293B"/>
+    <text x="36" y="222" fill="#FBBF24" font-size="11" font-weight="600">3. OpenRouter</text>
+    <text x="115" y="222" fill="#CBD5E1" font-size="11">openrouter/free</text>
+
+    <rect x="26" y="235" width="218" height="20" rx="5" fill="#1E293B"/>
+    <text x="36" y="249" fill="#94A3B8" font-size="10.5" font-weight="600">4. Ollama (Optional Local Fallback)</text>
+  </g>
+
+  <!-- Column 3 Bottom: Human-in-the-Loop Gate -->
+  <g transform="translate(575, 425)">
+    <rect width="270" height="158" rx="12" fill="#111827" stroke="#F59E0B" stroke-width="1.8"/>
+    <rect width="270" height="34" rx="12" fill="#78350F" opacity="0.45"/>
+    <text x="16" y="22" fill="#FCD34D" font-size="12" font-weight="700" letter-spacing="1">APPROVAL ENGINE (HITL)</text>
+
+    <text x="16" y="56" fill="#34D399" font-size="12" font-weight="700">✓ Read-Only Tools</text>
+    <text x="16" y="73" fill="#94A3B8" font-size="11">Execute immediately (search, list, read)</text>
+
+    <line x1="16" y1="86" x2="254" y2="86" stroke="#334155" stroke-width="1"/>
+
+    <text x="16" y="106" fill="#FBBF24" font-size="12" font-weight="700">⚠ Mutating / External Tools</text>
+    <text x="16" y="123" fill="#94A3B8" font-size="11">Pause → Send action preview to phone</text>
+    <text x="16" y="140" fill="#F8FAFC" font-size="11" font-weight="600">Requires explicit YES / NO (TTL-backed)</text>
+  </g>
+
+  <!-- Column 4: 21 Tools & Integrations -->
+  <g transform="translate(890, 120)">
+    <rect width="270" height="463" rx="12" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+    <rect width="270" height="36" rx="12" fill="#065F46" opacity="0.4"/>
+    <text x="16" y="23" fill="#6EE7B7" font-size="12" font-weight="700" letter-spacing="1">21 REGISTERED TOOLS</text>
+
+    <rect x="14" y="48" width="242" height="68" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="26" y="68" fill="#F8FAFC" font-size="13" font-weight="600">Gmail API (5 tools)</text>
+    <text x="26" y="85" fill="#94A3B8" font-size="11">Search, Read • Send, Reply, Archive</text>
+    <text x="26" y="102" fill="#34D399" font-size="10.5">Unified OAuth 2.0 + Auto-Refresh</text>
+
+    <rect x="14" y="126" width="242" height="68" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="26" y="146" fill="#F8FAFC" font-size="13" font-weight="600">Google Drive (4 tools)</text>
+    <text x="26" y="163" fill="#94A3B8" font-size="11">Search, Read Docs/Sheets/Slides/PDF</text>
+    <text x="26" y="180" fill="#FBBF24" font-size="10.5">Rename &amp; Share gated by approval</text>
+
+    <rect x="14" y="204" width="242" height="68" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="26" y="224" fill="#F8FAFC" font-size="13" font-weight="600">Google Calendar (5 tools)</text>
+    <text x="26" y="241" fill="#94A3B8" font-size="11">List, Free/Busy • Create, Reschedule</text>
+    <text x="26" y="258" fill="#FBBF24" font-size="10.5">Cancel &amp; Modify gated by approval</text>
+
+    <rect x="14" y="282" width="242" height="52" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="26" y="302" fill="#F8FAFC" font-size="13" font-weight="600">Google Contacts (2 tools)</text>
+    <text x="26" y="319" fill="#94A3B8" font-size="11">People API Search &amp; Contact Creation</text>
+
+    <rect x="14" y="344" width="242" height="52" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="26" y="364" fill="#F8FAFC" font-size="13" font-weight="600">Sandboxed Local Files (4 tools)</text>
+    <text x="26" y="381" fill="#94A3B8" font-size="11">Path-traversal jailed search/read/move</text>
+
+    <rect x="14" y="406" width="242" height="44" rx="8" fill="#0F172A" stroke="#1E293B"/>
+    <text x="26" y="425" fill="#38BDF8" font-size="12" font-weight="600">Memory &amp; Core Utilities</text>
+    <text x="26" y="441" fill="#94A3B8" font-size="10.5">Memory CRUD • Datetime • Capabilities</text>
+  </g>
+
+  <!-- Arrows -->
+  <!-- Channels -> Gateway -->
+  <line x1="250" y1="220" x2="288" y2="220" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
+  <!-- Gateway -> Orchestrator -->
+  <line x1="530" y1="220" x2="568" y2="220" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
+  <!-- Orchestrator -> Tools -->
+  <line x1="845" y1="220" x2="883" y2="220" stroke="#34D399" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
+  <!-- Orchestrator <-> Approval -->
+  <line x1="710" y1="395" x2="710" y2="418" stroke="#FBBF24" stroke-width="2.2" marker-end="url(#arrowAmber)" marker-start="url(#arrowAmber)"/>
+  <!-- Approval -> Tools -->
+  <line x1="845" y1="504" x2="883" y2="504" stroke="#FBBF24" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+  <!-- Orchestrator <-> SQLite -->
+  <path d="M 575 330 L 552 330 L 552 440 L 537 440" fill="none" stroke="#818CF8" stroke-width="2" marker-end="url(#arrowIndigo)"/>
+  <!-- Admin -> SQLite -->
+  <line x1="250" y1="415" x2="288" y2="415" stroke="#818CF8" stroke-width="2" marker-end="url(#arrowIndigo)"/>
+  <!-- Scheduler -> Gateway/Orchestrator -->
+  <path d="M 250 539 L 272 539 L 272 280 L 288 280" fill="none" stroke="#34D399" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arrowGreen)"/>
+</svg>
