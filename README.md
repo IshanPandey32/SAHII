@@ -218,7 +218,12 @@ python -m unittest discover -s tests -v
 ```
 
 ---
+## Contributors
 
+| Contributor | Role |
+| :--- | :--- |
+| [**Ishan Pandey**](https://github.com/IshanPandey32) | Creator, Architecture, Deployment & Maintenance |
+| [**Google Gemini**](https://gemini.google.com/) | AI Co-Architect & Pair Programmer |
 ## License
 
 Released under the [MIT License](LICENSE). Built by [Ishan Pandey](https://github.com/IshanPandey32).
